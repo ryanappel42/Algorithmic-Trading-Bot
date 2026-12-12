@@ -23,14 +23,14 @@ No human involvement required. It runs, trades, and reports entirely on its own.
 
 ---
 
-## Live Performance — Auto-updated December 11, 2026 01:49 AM EST
+## Live Performance — Auto-updated December 12, 2026 01:47 AM EST
 
 | Metric | Value |
 |--------|-------|
-| Portfolio Value | $103,372.86 |
-| Total P&L | $+3,372.86 (+3.37%) |
+| Portfolio Value | $103,508.68 |
+| Total P&L | $+3,508.68 (+3.51%) |
 | Daily P&L | 📈 $+0.00 (+0.00%) |
-| Cash Available | $86,090.82 |
+| Cash Available | $84,928.04 |
 | Open Positions | 5 |
 | Total Trades Executed | 50 |
 
@@ -39,11 +39,11 @@ No human involvement required. It runs, trades, and reports entirely on its own.
 ### Current Open Positions
 | Ticker | Shares | Value | Unrealized P&L |
 |--------|--------|-------|----------------|
-| AMD | 5 | $2,004.15 | $-128.46 |
-| BAC | 64 | $2,899.84 | $-219.81 |
-| JPM | 3 | $907.95 | $-36.28 |
-| NFLX | 53 | $3,172.58 | $+3.39 |
-| UNH | 24 | $8,297.52 | $+3.36 |
+| ADBE | 6 | $1,247.34 | $+44.10 |
+| AMD | 5 | $2,101.40 | $-31.21 |
+| JPM | 9 | $2,726.10 | $-39.05 |
+| NFLX | 53 | $3,280.17 | $+110.98 |
+| UNH | 27 | $9,225.63 | $-100.80 |
 
 
 ---
