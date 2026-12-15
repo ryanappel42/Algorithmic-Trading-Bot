@@ -23,15 +23,15 @@ No human involvement required. It runs, trades, and reports entirely on its own.
 
 ---
 
-## Live Performance — Auto-updated December 12, 2026 01:47 AM EST
+## Live Performance — Auto-updated December 15, 2026 05:59 AM EST
 
 | Metric | Value |
 |--------|-------|
-| Portfolio Value | $103,508.68 |
-| Total P&L | $+3,508.68 (+3.51%) |
+| Portfolio Value | $103,221.38 |
+| Total P&L | $+3,221.38 (+3.22%) |
 | Daily P&L | 📈 $+0.00 (+0.00%) |
-| Cash Available | $84,928.04 |
-| Open Positions | 5 |
+| Cash Available | $82,095.06 |
+| Open Positions | 7 |
 | Total Trades Executed | 50 |
 
 📈 Bot has been live since March 27, 2026
@@ -39,11 +39,13 @@ No human involvement required. It runs, trades, and reports entirely on its own.
 ### Current Open Positions
 | Ticker | Shares | Value | Unrealized P&L |
 |--------|--------|-------|----------------|
-| ADBE | 6 | $1,247.34 | $+44.10 |
-| AMD | 5 | $2,101.40 | $-31.21 |
-| JPM | 9 | $2,726.10 | $-39.05 |
-| NFLX | 53 | $3,280.17 | $+110.98 |
-| UNH | 27 | $9,225.63 | $-100.80 |
+| ADBE | 6 | $1,223.94 | $+20.70 |
+| AMD | 5 | $2,055.00 | $-77.61 |
+| BAC | 22 | $976.36 | $-24.68 |
+| CRM | 11 | $1,821.49 | $-10.37 |
+| JPM | 9 | $2,652.30 | $-112.85 |
+| NFLX | 53 | $3,151.91 | $-17.28 |
+| UNH | 27 | $9,245.32 | $-81.11 |
 
 
 ---
