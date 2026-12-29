@@ -23,12 +23,12 @@ No human involvement required. It runs, trades, and reports entirely on its own.
 
 ---
 
-## Live Performance — Auto-updated December 28, 2026 06:32 PM EST
+## Live Performance — Auto-updated December 29, 2026 03:58 PM EST
 
 | Metric | Value |
 |--------|-------|
-| Portfolio Value | $105,127.75 |
-| Total P&L | $+5,127.75 (+5.13%) |
+| Portfolio Value | $104,824.07 |
+| Total P&L | $+4,824.07 (+4.82%) |
 | Daily P&L | 📈 $+0.00 (+0.00%) |
 | Cash Available | $59,057.63 |
 | Open Positions | 8 |
@@ -39,14 +39,14 @@ No human involvement required. It runs, trades, and reports entirely on its own.
 ### Current Open Positions
 | Ticker | Shares | Value | Unrealized P&L |
 |--------|--------|-------|----------------|
-| ADBE | 37 | $7,659.00 | $+160.16 |
-| AMD | 12 | $5,801.76 | $-15.58 |
-| BAC | 22 | $1,039.06 | $+38.02 |
-| CRM | 111 | $17,319.33 | $-267.34 |
-| JPM | 19 | $5,918.69 | $+261.84 |
-| MSFT | 2 | $930.38 | $+60.68 |
-| NFLX | 53 | $3,425.92 | $+256.73 |
-| NVDA | 28 | $3,975.98 | $+246.97 |
+| ADBE | 37 | $7,586.11 | $+87.27 |
+| AMD | 12 | $5,718.96 | $-98.38 |
+| BAC | 22 | $1,038.07 | $+37.03 |
+| CRM | 111 | $17,324.88 | $-261.79 |
+| JPM | 19 | $5,912.04 | $+255.19 |
+| MSFT | 2 | $923.52 | $+53.82 |
+| NFLX | 53 | $3,342.45 | $+173.25 |
+| NVDA | 28 | $3,920.42 | $+191.41 |
 
 
 ---
